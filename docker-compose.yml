@@ -20,7 +20,7 @@ services:
       - proxy-network
 
   nginx-proxy-letsencrypt:
-    image: nginx-proxy/acme-companion
+    image: nginxproxy/acme-companion
     container_name: nginx-proxy-letsencrypt
     restart: unless-stopped
     volumes:
